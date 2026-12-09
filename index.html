@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0b101d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Royale Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    html, body {
+      width: 100% !important;
+      max-width: 560px;
+      margin: 0 auto;
+      min-height: 100vh;
+    }
+    @media (max-width: 600px) {
+      #resizeBtn,
+      #widthRange,
+      label[for="widthRange"] {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="brand-crown">👑</span>
+        <div>
+          <h1>ROYALE TRACKER</h1>
+          <div class="brand-sub">Статистика и лог боёв</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="compareBtn" class="icon-btn" title="Сравнить двух игроков">🆚</button>
+        <button id="resizeBtn" class="icon-btn" title="Переключить ширину окна">↔</button>
+        <button id="refreshAllBtn" class="icon-btn" title="Обновить все аккаунты">↻</button>
+        <button id="toggleSettingsBtn" class="icon-btn" title="Настройки и добавление">⚙</button>
+      </div>
+    </header>
+
+    <section id="settingsPanel" class="settings-panel hidden">
+      <div class="form-group">
+        <label for="apiKeyInput">🔑 JWT API-токен (Developer Portal)</label>
+        <div class="input-row">
+          <input type="password" id="apiKeyInput" placeholder="eyJ0eXAiOiJKV1Qi...">
+          <button id="saveKeyBtn" class="btn-gold">Сохранить</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="playerTagInput">🏷 Тег игрока</label>
+        <div class="input-row">
+          <input type="text" id="playerTagInput" placeholder="#J88RP88G0">
+          <button id="addAccountBtn" class="btn-blue">Добавить</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="widthRange">📐 Ширина окна: <span id="widthValueLabel">440</span> px</label>
+        <input type="range" id="widthRange" min="400" max="700" step="10" value="440" class="range-input">
+      </div>
+    </section>
+
+    <div id="statusMessage" class="status-message hidden"></div>
+
+    <section id="compareView" class="clan-view hidden"></section>
+
+    <section id="clanView" class="clan-view hidden"></section>
+
+    <main id="accountsList" class="accounts-list"></main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
