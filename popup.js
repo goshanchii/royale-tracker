@@ -1,5 +1,5 @@
+const PROXY_BASE = "https://cr-proxy.s37uslik.workers.dev/v1";
 const browser = globalThis.browser || globalThis.chrome;
-
 const I18N = {
   ru: {
     appSub: "Статистика и лог боёв",
