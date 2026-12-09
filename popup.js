@@ -147,7 +147,7 @@ const statusMessage = document.getElementById("statusMessage");
 const accountsList = document.getElementById("accountsList");
 const clanView = document.getElementById("clanView");
 let compareView = document.getElementById("compareView");
-let apiKey = "";
+let apiKey = "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiIsImtpZCI6IjI4YTMxOGY3LTAwMDAtYTFlYi03ZmExLTJjNzQzM2M2Y2NhNSJ9.eyJpc3MiOiJzdXBlcmNlbGwiLCJhdWQiOiJzdXBlcmNlbGw6Z2FtZWFwaSIsImp0aSI6IjZiNWU4Mjc5LTdjMDItNDMwOC05YWVlLTc4ZWRmYzRkMGFlMSIsImlhdCI6MTc5Njc0OTc5MSwic3ViIjoiZGV2ZWxvcGVyLzBmZGQ1MjUwLWM5NGMtNDNiNy05MjZkLTE0NTU0ZTQxODQxZiIsInNjb3BlcyI6WyJyb3lhbGUiXSwibGltaXRzIjpbeyJ0aWVyIjoiZGV2ZWxvcGVyL3NpbHZlciIsInR5cGUiOiJ0aHJvdHRsaW5nIn0seyJjaWRycyI6WyI0Ni4yNDIuMTIuMTcwIiwiNDYuMTM4LjIwLjEzNyIsIjQ1Ljc5LjIxOC43OSJdLCJ0eXBlIjoiY2xpZW50In1dfQ.f3Z2j0l_vs2I0H7SSDw6pDT8lO9odkh0r4yjY5r-MoJChpuOIlY3tVJ44mHaAXfakC7kQ5x6Q90krJL6ctNg3A";
 let accounts = new Array();
 let popupWidth = 440;
 function ensureHeaderControls()  {
